@@ -22,7 +22,7 @@ paper <Cite Key="JV02"/> for more details.
 The <Package>toric</Package> package also contains
 several commands unrelated to toric varieties
 (mostly for list manipulations). 
-These will not be described in this documention but 
+These will not be described in this documentation but 
 they are briefly documented in the <C>lib/util.gd</C>
 file.
  
@@ -181,7 +181,7 @@ both <M>\sigma_1</M> and <M>\sigma_2</M> (and hence
 belongs to <M>\Delta</M>).
 </Item>
 </List>
-In particular, the face of a cone in a fan is a cone is the fan.
+In particular, the face of a cone in a fan is a cone in the fan.
 <P/>
 If <M>V</M> is the (set-theoretic) union of the
 cones in <M>\Delta</M> then we call the fan <B>complete</B>.
@@ -228,7 +228,7 @@ R_\sigma = F [S_\sigma]
 denote the ``group algebra'' of this semigroup. It is a
 finitely generated commutative F-algebra.
 It is in fact integrally closed (<Cite Key="F93"/>, page 29).
-We may interprete <M>R_\sigma</M> as a subring of 
+We may interpret <M>R_\sigma</M> as a subring of 
 <M>R=F [x_1,...,x_n]</M> as follows: First, 
 identify each <M>e_i^*</M> with the variable <M>x_i</M>.
 If <M>S_\sigma</M> is generated as a semigroup by 
@@ -639,7 +639,7 @@ Idea:  let <M>M</M> be the maximum of the absolute values of the
 coordinates of the <A>L</A>[i]'s, for each vector <M>v</M> in 
 <M>[1..M]^n</M>, test if <M>v</M> is in the dual cone 
 <M>\sigma^*</M>. If so, 
-add <M>v</M> to list of possible generators. 
+add <M>v</M> to the list of possible generators. 
 Once this for loop is finished, one can check 
 this list for redundant generators. The  
 trick is to simply omit those elements 
@@ -726,7 +726,7 @@ Let <M>\Delta</M> denote a complete nonsingular fan.
 vectors in the rays for the fan <M>\Delta</M>
 which determine the Weil divisors of <M>X(\Delta)</M>.
 <Br></Br>
-<A>D</A> is the list of coefficients for the a Weil divisor.
+<A>D</A> is the list of coefficients for a Weil divisor.
 <Br></Br>
 <E>Output</E>: the linear expressions in the affine coordinates of the
 space of the cone which must be positive for a point to be in the

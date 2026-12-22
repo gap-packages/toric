@@ -59,7 +59,7 @@ SetPackageInfo( rec(
   ArchiveFormats := ".tar.gz",
 
   AbstractHTML := 
-    "<span class=\"pkgname\">toric</span> is a <span class=\"pkgname\">GAP</span>package for computing with toric varieties.",
+    "<span class=\"pkgname\">toric</span> is a <span class=\"pkgname\">GAP</span> package for computing with toric varieties.",
 
 
   PackageDoc := rec(
